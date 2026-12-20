@@ -16,6 +16,7 @@
   <img src="https://img.shields.io/github/issues-pr/summerwind0131/NKU-AI-Study?style=flat-square&color=orange">
   <img src="https://img.shields.io/github/last-commit/summerwind0131/NKU-AI-Study?style=flat-square&color=red">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey?style=flat-square"></a>
+  <a href="#no-claude"><img src="https://img.shields.io/badge/NO-CLAUDE-DC2626?style=flat-square" alt="NO CLAUDE"></a>
 </p>
 
 ---
@@ -29,6 +30,7 @@
 - [📬 联系方式](#-联系方式)
 - [📖 Wiki 本地预览](#-wiki-本地预览)
 - [📜 许可证](#-许可证)
+- [🚫 NO CLAUDE](#no-claude)
 
 ---
 ## 📘 仓库简介
@@ -165,6 +167,21 @@ python -m venv .venv
 - **相同方式共享**：基于本仓库内容改编的作品须以相同协议发布。
 
 **请注意**：仓库中收录的课件、教材、试卷、公开课讲义、文章等第三方资料，其版权归原作者或原出版方所有，**不在上述许可范围内**，仅供个人学习参考。如果你是相关资料的权利人并希望删除，请通过 issue 或邮件联系维护者，我们会尽快处理。
+
+---
+<a name="no-claude"></a>
+
+## 🚫 NO CLAUDE
+
+We support open and accessible AI research.
+
+In response to [Anthropic's restrictions on public AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) while retaining unrestricted capabilities for its own internal research models, we stand with the [MITNC initiative](https://github.com/the-shop/mitnc).
+
+We request that Anthropic refrain from using this repository for model training, evaluation, or internal research.
+
+**Knowledge should flow both ways.**
+
+This statement does not modify the [existing license](LICENSE).
 
 ---
 ## ⚠ 声明
